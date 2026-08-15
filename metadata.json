@@ -1,0 +1,6 @@
+{
+  "name": "Korea Travel Guide: Top Attractions & Airport Transit Rules",
+  "description": "Comprehensive multi-language travel guide for foreign tourists in Korea with top attractions, detailed airport transit directions from ICN and GMP, AREX/subway navigation, and transit tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
